@@ -1,0 +1,51 @@
+{
+  "monthlyFeeType": "Optionale Wartung",
+  "plans": [
+    {
+      "name": "Plan A",
+      "title": "Website-Grundlagen",
+      "price": 2499.99,
+      "currency": "EUR",
+      "priceNote": "Einmaliges Projekt · Einstiegspreis",
+      "monthlyFee": 199,
+      "description": "Ein professioneller Onlineauftritt, der Besucherinnen und Besucher zur Kontaktaufnahme einlädt.",
+      "features": [
+        "Individuelle einseitige Website",
+        "Responsives Design",
+        "Einrichtung eines Kontaktformulars",
+        "Suchmaschinenfreundliche Grundlagen"
+      ]
+    },
+    {
+      "name": "Plan B",
+      "title": "Digitales Produkt",
+      "price": 7700,
+      "currency": "EUR",
+      "priceNote": "Einmaliges Projekt · Einstiegspreis",
+      "monthlyFee": 499,
+      "description": "Ein erweitertes digitales Erlebnis, zugeschnitten auf die Abläufe Ihrer Kundschaft.",
+      "features": [
+        "Mehrseitiges digitales Produkt",
+        "Individuelle interaktive Funktionen",
+        "Vorbereitet für Backend-Integration",
+        "Veröffentlichung und Übergabe"
+      ],
+      "featured": true
+    },
+    {
+      "name": "Plan C",
+      "title": "Komplette Plattform",
+      "price": 26900,
+      "currency": "EUR",
+      "priceNote": "Einmaliges Projekt · Einstiegspreis",
+      "monthlyFee": 1000,
+      "description": "Ein vernetztes Softwareprodukt, das auf Ihre größere Geschäftsidee abgestimmt ist.",
+      "features": [
+        "Produktarchitektur",
+        "Design für Web und Mobilgeräte",
+        "Individuelle Systemintegrationen",
+        "Schrittweiser Umsetzungsplan"
+      ]
+    }
+  ]
+}
